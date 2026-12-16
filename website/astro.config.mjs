@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import { fileURLToPath } from 'node:url';
 
 import { base, languages, site } from './site.config.mjs';
 
@@ -19,7 +20,17 @@ export default defineConfig({
     },
   },
   // This package must not load the Electron application's parent PostCSS configuration.
-  vite: { css: { postcss: { plugins: [] } } },
+  vite: {
+    css: { postcss: { plugins: [] } },
+    server: {
+      fs: {
+        allow: [
+          fileURLToPath(new URL('.', import.meta.url)),
+          fileURLToPath(new URL('../assets/branding/manga2ink/exports/', import.meta.url)),
+        ],
+      },
+    },
+  },
   devToolbar: {
     enabled: false,
   },
