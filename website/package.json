@@ -23,8 +23,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.11",
-    "astro": "^7.4.11",
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.5.0",
     "sharp": "^0.35.3"
   },
   "allowScripts": {
@@ -32,20 +32,21 @@
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@axe-core/playwright": "4.14.0",
+    "@axe-core/playwright": "4.14.1",
     "@eslint/js": "10.0.1",
-    "@playwright/test": "1.65.0",
+    "@playwright/test": "1.66.0",
     "audit-ci": "7.1.0",
     "cheerio": "1.2.0",
-    "eslint": "10.14.0",
-    "globals": "^17.14.0",
+    "eslint": "10.17.0",
+    "globals": "^17.15.0",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "6.0.3"
   },
   "overrides": {
     "postcss-selector-parser": "^7.1.6",
-    "minimatch": "11.0.5"
+    "minimatch": "11.0.12",
+    "css-what": "8.1.0"
   },
   "engines": {
     "node": ">=24.0.0",
